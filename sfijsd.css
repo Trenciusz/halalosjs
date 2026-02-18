@@ -1,0 +1,13 @@
+#container{
+    border: solid black 4px;
+}
+
+table{
+    border: solid black 4px;
+    width: 300px;
+    height: 300px;
+}
+
+td{
+    border: solid purple 4px;
+}
